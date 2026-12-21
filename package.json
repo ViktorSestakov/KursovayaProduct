@@ -1,0 +1,17 @@
+{
+  "name": "kursovaya-product",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Информационная система управления гостиничными номерами (Node.js, node:sqlite, node:http)",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node scripts/demo.js",
+    "test": "node --test",
+    "check": "node --check server.js && node --check src/app.js && node --check src/db.js"
+  }
+}
