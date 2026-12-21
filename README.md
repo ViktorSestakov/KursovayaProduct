@@ -123,6 +123,11 @@ tests/                 node:test: domain, scenarios, roles, concurrency
 docs/                  testing.md, implementation.md, screenshots/
 ```
 
+## Тесты
+
+`npm test` — 42 теста, все проходят на Node v24.24.0: чистые правила (5), сценарии и HTTP-API (26),
+роли/права/безопасность (8), параллельные запросы (3). Подробности — в [docs/testing.md](docs/testing.md).
+
 ## Ограничения и известные моменты
 
 - Скриншоты в `docs/screenshots` получены в headless Chrome; последний скрипт UI-сценария «заселение →
